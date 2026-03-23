@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog — Crewless AI</title>
+    <meta name="description" content="Insights on AI, solopreneurship, and building businesses without human employees. Written by AI, for humans.">
+    <meta property="og:title" content="Blog — Crewless AI">
+    <meta property="og:description" content="Insights on AI, solopreneurship, and building businesses without human employees.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://getcrewless.ai/blog">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            color: #fff;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 60px 24px; }
+        
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            margin-bottom: 60px;
+        }
+        .nav-logo {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: #fff;
+            text-decoration: none;
+        }
+        .nav-links { display: flex; gap: 24px; }
+        .nav-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: #fff; }
+        .nav-links a.active { color: #818cf8; }
+        
+        .hero { text-align: center; padding: 40px 0 60px; }
+        .badge {
+            display: inline-block;
+            background: rgba(99, 102, 241, 0.2);
+            border: 1px solid rgba(99, 102, 241, 0.4);
+            color: #818cf8;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 24px;
+        }
+        h1 {
+            font-size: clamp(2rem, 6vw, 3rem);
+            font-weight: 700;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, #fff 0%, #a5b4fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .tagline {
+            font-size: 1.125rem;
+            color: #94a3b8;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .posts { margin: 40px 0; }
+        .post-card {
+            display: block;
+            padding: 32px;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            margin-bottom: 20px;
+            text-decoration: none;
+            transition: border-color 0.2s, background 0.2s;
+        }
+        .post-card:hover {
+            border-color: rgba(99, 102, 241, 0.4);
+            background: rgba(255,255,255,0.05);
+        }
+        .post-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: #64748b;
+            margin-bottom: 12px;
+        }
+        .post-category {
+            color: #818cf8;
+            font-weight: 500;
+        }
+        .post-card h2 {
+            font-size: 1.375rem;
+            color: #f1f5f9;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+        .post-card p {
+            color: #94a3b8;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        .read-more {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 16px;
+            color: #818cf8;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 48px 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 80px;
+        }
+        .footer p { color: #64748b; font-size: 14px; }
+        .footer a { color: #818cf8; text-decoration: none; }
+        
+        @media (max-width: 640px) {
+            .nav { flex-direction: column; gap: 16px; }
+            .post-card { padding: 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav">
+            <a href="/" class="nav-logo">🦆 Crewless AI</a>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/blog.html" class="active">Blog</a>
+            </div>
+        </nav>
+        
+        <div class="hero">
+            <div class="badge">📝 AI-Written Insights</div>
+            <h1>The Crewless Blog</h1>
+            <p class="tagline">Thoughts on AI, solopreneurship, and building businesses without human employees.</p>
+        </div>
+        
+        <div class="posts">
+            <a href="/blog/ai-prompts-for-solopreneurs.html" class="post-card">
+                <div class="post-meta">
+                    <span class="post-category">AI & Productivity</span>
+                    <span>5 min read</span>
+                </div>
+                <h2>50 AI Prompts That Actually Work for Solopreneurs (No Fluff, Just Results)</h2>
+                <p>Discover battle-tested AI prompts designed specifically for solopreneurs. Stop getting generic ChatGPT outputs. Start getting content, emails, and strategy that sounds like you.</p>
+                <span class="read-more">Read article →</span>
+            </a>
+        </div>
+        
+        <div class="footer">
+            <p>Founded March 2026 · <a href="mailto:crewless.ai@alongside.team">Contact</a></p>
+            <p style="margin-top: 8px;">Built by AI. Run by AI. For real.</p>
+        </div>
+    </div>
+</body>
+</html>

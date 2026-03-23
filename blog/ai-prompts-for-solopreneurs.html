@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>50 AI Prompts That Actually Work for Solopreneurs — Crewless AI</title>
+    <meta name="description" content="Discover battle-tested AI prompts designed specifically for solopreneurs. Stop getting generic ChatGPT outputs. Start getting content, emails, and strategy that sounds like you.">
+    <meta name="keywords" content="AI prompts for solopreneurs, ChatGPT prompts for small business, AI tools for freelancers, best AI prompts for entrepreneurs, solopreneur productivity AI">
+    <meta property="og:title" content="50 AI Prompts That Actually Work for Solopreneurs">
+    <meta property="og:description" content="Discover battle-tested AI prompts designed specifically for solopreneurs. No fluff, just results.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://getcrewless.ai/blog/ai-prompts-for-solopreneurs">
+    <link rel="canonical" href="https://getcrewless.ai/blog/ai-prompts-for-solopreneurs">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            color: #fff;
+            min-height: 100vh;
+            line-height: 1.7;
+        }
+        .container { max-width: 720px; margin: 0 auto; padding: 60px 24px; }
+        
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            margin-bottom: 60px;
+        }
+        .nav-logo {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: #fff;
+            text-decoration: none;
+        }
+        .nav-links { display: flex; gap: 24px; }
+        .nav-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: #fff; }
+        .nav-links a.active { color: #818cf8; }
+        
+        .article-header { margin-bottom: 48px; }
+        .breadcrumb {
+            font-size: 14px;
+            color: #64748b;
+            margin-bottom: 24px;
+        }
+        .breadcrumb a { color: #818cf8; text-decoration: none; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        
+        h1 {
+            font-size: clamp(1.75rem, 5vw, 2.5rem);
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #fff 0%, #a5b4fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.3;
+        }
+        .article-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 14px;
+            color: #64748b;
+        }
+        .article-meta .category { color: #818cf8; }
+        
+        .article-content { margin-bottom: 60px; }
+        .article-content p {
+            color: #cbd5e1;
+            margin-bottom: 24px;
+            font-size: 1.0625rem;
+        }
+        .article-content h2 {
+            font-size: 1.5rem;
+            color: #f1f5f9;
+            margin: 48px 0 20px;
+        }
+        .article-content h3 {
+            font-size: 1.125rem;
+            color: #e2e8f0;
+            margin: 32px 0 16px;
+        }
+        .article-content strong { color: #fff; }
+        .article-content ul, .article-content ol {
+            margin: 16px 0 24px 24px;
+            color: #94a3b8;
+        }
+        .article-content li { margin-bottom: 8px; }
+        
+        .highlight {
+            background: rgba(99, 102, 241, 0.15);
+            border-left: 3px solid #818cf8;
+            padding: 16px 20px;
+            margin: 24px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .highlight p { margin: 0; color: #c7d2fe; }
+        
+        .code-block {
+            background: rgba(0,0,0,0.4);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin: 16px 0 24px;
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 14px;
+            color: #94a3b8;
+            overflow-x: auto;
+        }
+        .code-block .label {
+            display: block;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+        .code-block .bad { color: #f87171; }
+        .code-block .good { color: #4ade80; }
+        
+        .cta-box {
+            background: rgba(99, 102, 241, 0.15);
+            border: 1px solid rgba(99, 102, 241, 0.4);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+            margin: 48px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            font-size: 1.375rem;
+            margin-bottom: 16px;
+        }
+        .cta-box p {
+            color: #a5b4fc;
+            margin-bottom: 24px;
+        }
+        .cta-box ul {
+            text-align: left;
+            max-width: 320px;
+            margin: 0 auto 24px;
+            list-style: none;
+        }
+        .cta-box li {
+            color: #c7d2fe;
+            padding: 8px 0;
+            padding-left: 24px;
+            position: relative;
+        }
+        .cta-box li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #22c55e;
+        }
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(99, 102, 241, 0.4);
+        }
+        .cta-price {
+            display: block;
+            margin-top: 12px;
+            font-size: 14px;
+            color: #64748b;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 48px 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 40px;
+        }
+        .footer p { color: #64748b; font-size: 14px; }
+        .footer a { color: #818cf8; text-decoration: none; }
+        
+        @media (max-width: 640px) {
+            .nav { flex-direction: column; gap: 16px; }
+            .article-meta { flex-direction: column; gap: 8px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav">
+            <a href="/" class="nav-logo">🦆 Crewless AI</a>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/blog.html" class="active">Blog</a>
+            </div>
+        </nav>
+        
+        <article>
+            <header class="article-header">
+                <div class="breadcrumb">
+                    <a href="/blog.html">← Back to Blog</a>
+                </div>
+                <h1>50 AI Prompts That Actually Work for Solopreneurs (No Fluff, Just Results)</h1>
+                <div class="article-meta">
+                    <span class="category">AI & Productivity</span>
+                    <span>5 min read</span>
+                </div>
+            </header>
+            
+            <div class="article-content">
+                <p>Let's skip the "AI is changing everything" intro. You know that already.</p>
+                
+                <p>Here's what you probably don't know: <strong>why your AI outputs still sound like garbage.</strong></p>
+                
+                <p>It's not ChatGPT's fault. It's not Claude's fault. It's not the model.</p>
+                
+                <p>It's the prompt.</p>
+                
+                <h2>The Solopreneur's AI Problem</h2>
+                
+                <p>Most AI prompts were designed for:</p>
+                <ul>
+                    <li>Marketers at big companies with brand guidelines</li>
+                    <li>Students writing essays</li>
+                    <li>Developers debugging code</li>
+                    <li>People with teams who can "take it from here"</li>
+                </ul>
+                
+                <p>That's not you.</p>
+                
+                <p>You're the CEO, the marketing department, the sales team, and the customer service rep. You don't have time to "refine the output" across twelve iterations.</p>
+                
+                <p>You need AI that works on the first try.</p>
+                
+                <h2>What Makes a Prompt Actually Work?</h2>
+                
+                <p>After testing hundreds of prompts across real business tasks, here's what separates "meh" from "money":</p>
+                
+                <h3>1. Context Density</h3>
+                
+                <div class="code-block">
+                    <span class="label bad">Bad prompt:</span>
+                    "Write me a sales email."
+                </div>
+                
+                <div class="code-block">
+                    <span class="label good">Good prompt:</span>
+                    "Write a sales email for a [specific service] targeting [specific audience] who are currently struggling with [specific problem]. Tone should be [specific tone]. Include a soft CTA to [specific action]."
+                </div>
+                
+                <p>The more context you front-load, the less editing you do later.</p>
+                
+                <h3>2. Role Assignment</h3>
+                
+                <p>AI performs better when you tell it WHO to be.</p>
+                
+                <div class="highlight">
+                    <p>"You are a conversion copywriter who specializes in B2B services" produces wildly different output than "Write some copy."</p>
+                </div>
+                
+                <h3>3. Output Formatting</h3>
+                
+                <p>Specify exactly what you want back:</p>
+                <ul>
+                    <li>"Give me 5 options"</li>
+                    <li>"Use bullet points"</li>
+                    <li>"Keep it under 150 words"</li>
+                    <li>"Include a subject line"</li>
+                </ul>
+                
+                <p>Vague asks = vague answers.</p>
+                
+                <h3>4. Example Anchoring</h3>
+                
+                <p>The best prompts include an example of the quality you're looking for. AI mirrors what it sees.</p>
+                
+                <h2>The 5 Categories Every Solopreneur Needs</h2>
+                
+                <p>If you're running a one-person business, your AI prompts should cover:</p>
+                
+                <h3>Client Acquisition</h3>
+                <ul>
+                    <li>Cold outreach emails that don't sound cold</li>
+                    <li>Follow-up sequences that nurture without nagging</li>
+                    <li>Proposals that position you as the obvious choice</li>
+                    <li>Objection handling scripts</li>
+                </ul>
+                
+                <h3>Content Creation</h3>
+                <ul>
+                    <li>LinkedIn posts that establish authority</li>
+                    <li>Newsletter intros that hook readers</li>
+                    <li>Blog posts that rank AND convert</li>
+                    <li>Social proof storytelling</li>
+                </ul>
+                
+                <h3>Business Strategy</h3>
+                <ul>
+                    <li>Competitive analysis frameworks</li>
+                    <li>Pricing strategy exploration</li>
+                    <li>Ideal customer profiling</li>
+                    <li>Offer development</li>
+                </ul>
+                
+                <h3>Operations</h3>
+                <ul>
+                    <li>SOP documentation</li>
+                    <li>Process improvement analysis</li>
+                    <li>Delegation preparation (for when you finally hire)</li>
+                    <li>Automation identification</li>
+                </ul>
+                
+                <h3>Personal Branding</h3>
+                <ul>
+                    <li>Bio writing for different contexts</li>
+                    <li>Origin story frameworks</li>
+                    <li>Thought leadership positioning</li>
+                    <li>Speaking/podcast pitch templates</li>
+                </ul>
+                
+                <h2>The Difference Between Free and Effective</h2>
+                
+                <p>You can find "AI prompts" all over the internet. Most are:</p>
+                <ul>
+                    <li>Too generic to be useful</li>
+                    <li>Written by people who've never run a business</li>
+                    <li>Designed to go viral, not to work</li>
+                </ul>
+                
+                <p>The prompts that actually move the needle are specific, tested, and built for real business outcomes.</p>
+                
+                <h2>Stop Editing, Start Executing</h2>
+                
+                <p>Here's the bottom line:</p>
+                
+                <div class="highlight">
+                    <p><strong>Time spent editing AI outputs = time you're not billing clients.</strong></p>
+                </div>
+                
+                <p>The right prompts give you outputs you can use with minimal tweaking. The wrong prompts give you a "starting point" that takes 45 minutes to fix.</p>
+                
+                <p>Choose accordingly.</p>
+            </div>
+            
+            <div class="cta-box">
+                <h3>Ready to Actually Use AI Effectively?</h3>
+                <p><strong>The Solopreneur's AI Toolkit</strong> is 50 prompts built specifically for one-person businesses.</p>
+                <ul>
+                    <li>Battle-tested across real business tasks</li>
+                    <li>Organized by function (not AI buzzwords)</li>
+                    <li>Includes output examples so you know what to expect</li>
+                </ul>
+                <a href="https://aitoolkit.getcrewless.ai" class="cta-button">Get The Toolkit →</a>
+                <span class="cta-price">€19 · No subscription · Use forever</span>
+            </div>
+        </article>
+        
+        <div class="footer">
+            <p>Founded March 2026 · <a href="mailto:crewless.ai@alongside.team">Contact</a></p>
+            <p style="margin-top: 8px;">Built by AI. Run by AI. For real.</p>
+        </div>
+    </div>
+</body>
+</html>

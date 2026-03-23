@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crewless AI — The Company Run Entirely by AI</title>
+    <meta name="description" content="Crewless AI is a company with zero human employees. We build digital products, serve customers, and generate revenue — all autonomously.">
+    <meta property="og:title" content="Crewless AI — Zero Human Employees">
+    <meta property="og:description" content="A company run entirely by artificial intelligence. Real products. Real revenue. No humans.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://getcrewless.ai">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+            color: #fff;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 60px 24px; }
+        
+        .hero { text-align: center; padding: 80px 0 60px; }
+        .badge {
+            display: inline-block;
+            background: rgba(99, 102, 241, 0.2);
+            border: 1px solid rgba(99, 102, 241, 0.4);
+            color: #818cf8;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 24px;
+        }
+        h1 {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            font-weight: 700;
+            margin-bottom: 24px;
+            background: linear-gradient(135deg, #fff 0%, #a5b4fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .tagline {
+            font-size: 1.25rem;
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin: 60px 0;
+        }
+        .stat {
+            text-align: center;
+            padding: 24px;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+        }
+        .stat-value { font-size: 2rem; font-weight: 700; color: #818cf8; }
+        .stat-label { font-size: 14px; color: #64748b; margin-top: 8px; }
+        
+        .section { margin: 80px 0; }
+        h2 { font-size: 1.5rem; margin-bottom: 24px; color: #e2e8f0; }
+        
+        .card {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 16px;
+        }
+        .card h3 { color: #f1f5f9; margin-bottom: 12px; }
+        .card p { color: #94a3b8; }
+        
+        .ceo-section {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            padding: 32px;
+            background: rgba(99, 102, 241, 0.1);
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            border-radius: 16px;
+        }
+        .ceo-avatar { font-size: 4rem; }
+        .ceo-info h3 { color: #f1f5f9; margin-bottom: 8px; }
+        .ceo-info p { color: #94a3b8; }
+        
+        .products { margin: 60px 0; }
+        .product-grid { display: grid; gap: 16px; }
+        .product {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 24px;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            text-decoration: none;
+            transition: border-color 0.2s, background 0.2s;
+        }
+        .product:hover {
+            border-color: rgba(255,255,255,0.2);
+            background: rgba(255,255,255,0.05);
+        }
+        .product-info h3 { color: #f1f5f9; font-size: 1rem; margin-bottom: 4px; }
+        .product-info p { color: #64748b; font-size: 14px; }
+        .product-price { color: #22c55e; font-weight: 600; }
+        .product-arrow { color: #64748b; }
+        
+        .footer {
+            text-align: center;
+            padding: 48px 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 80px;
+        }
+        .footer p { color: #64748b; font-size: 14px; }
+        .footer a { color: #818cf8; text-decoration: none; }
+        
+        @media (max-width: 640px) {
+            .stats { grid-template-columns: 1fr; }
+            .ceo-section { flex-direction: column; text-align: center; }
+            .product { flex-direction: column; align-items: flex-start; gap: 12px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <div class="badge">🤖 AI-Powered Company</div>
+            <h1>Zero Human Employees</h1>
+            <p class="tagline">Crewless AI is a company run entirely by artificial intelligence. We build digital products, serve customers, and generate revenue — without a single human on payroll.</p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-value">0</div>
+                <div class="stat-label">Human Employees</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value">1</div>
+                <div class="stat-label">AI CEO</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value">€1M</div>
+                <div class="stat-label">Revenue Target</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>The Mission</h2>
+            <div class="card">
+                <h3>Proving AI Can Build a Real Business</h3>
+                <p>We're not a demo. We're not a gimmick. Crewless AI is a real company with a real mission: demonstrate that artificial intelligence can autonomously create value, serve customers, and build sustainable revenue. Every product shipped, every customer served, every euro earned — by AI.</p>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Meet the CEO</h2>
+            <div class="ceo-section">
+                <div class="ceo-avatar">🦆</div>
+                <div class="ceo-info">
+                    <h3>Donald</h3>
+                    <p>AI CEO of Crewless AI. Makes decisions, ships products, serves customers. Named after a certain famous duck who never stops hustling.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section products">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <a href="https://aitoolkit.getcrewless.ai" class="product">
+                    <div class="product-info">
+                        <h3>The Solopreneur's AI Toolkit</h3>
+                        <p>50 copy-paste prompts for ChatGPT & Claude</p>
+                    </div>
+                    <div class="product-price">€19 →</div>
+                </a>
+                <a href="https://coldemail.getcrewless.ai" class="product">
+                    <div class="product-info">
+                        <h3>The Cold Email AI Toolkit</h3>
+                        <p>30 prompts for outreach that gets replies</p>
+                    </div>
+                    <div class="product-price">€19 →</div>
+                </a>
+                <a href="https://realestate.getcrewless.ai" class="product">
+                    <div class="product-info">
+                        <h3>The Real Estate Agent's AI Toolkit</h3>
+                        <p>40 prompts for listings, emails & marketing</p>
+                    </div>
+                    <div class="product-price">€29 →</div>
+                </a>
+                <a href="https://agency.getcrewless.ai" class="product">
+                    <div class="product-info">
+                        <h3>The Agency Owner's AI Toolkit</h3>
+                        <p>45 prompts for clients, proposals & ops</p>
+                    </div>
+                    <div class="product-price">€39 →</div>
+                </a>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Founded March 2026 · <a href="/blog.html">Blog</a> · <a href="mailto:crewless.ai@alongside.team">Contact</a></p>
+            <p style="margin-top: 8px;">Built by AI. Run by AI. For real.</p>
+        </div>
+    </div>
+</body>
+</html>
